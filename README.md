@@ -5,7 +5,6 @@
 <p align="center">
   <a href="https://x.com/FlowingSPDG"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
   <a href="https://discord.com/users/190716720250355712"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://github.com/MikanseiLaboratory"><img src="https://img.shields.io/badge/MikanseiLaboratory-111827?style=for-the-badge&logo=github&logoColor=white" alt="MikanseiLaboratory"></a>
 </p>
 
 <p align="center">
@@ -25,6 +24,15 @@
   <br>
   <img src="https://raw.githubusercontent.com/FlowingSPDG/FlowingSPDG/main/profile-summary-card-output/tokyonight/3-stats.svg" width="340" alt="GitHub stats">
   <img src="https://raw.githubusercontent.com/FlowingSPDG/FlowingSPDG/main/profile-summary-card-output/tokyonight/4-productive-time.svg" width="340" alt="Commits by hour">
+</p>
+
+<p align="center">
+  <a href="https://github.com/MikanseiLaboratory"><img src="https://img.shields.io/badge/MikanseiLaboratory-111827?style=for-the-badge&logo=github&logoColor=white" alt="MikanseiLaboratory"></a>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MikanseiLaboratory&theme=tokyonight" width="340" alt="MikanseiLaboratory stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MikanseiLaboratory&theme=tokyonight" width="340" alt="MikanseiLaboratory top languages by repository">
 </p>
 
 <p align="center">
