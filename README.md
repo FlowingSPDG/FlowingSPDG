@@ -1,71 +1,40 @@
-# Hi, I'm FlowingSPDG 👋
-### Broadcast Tool Developer | Freelancer
+<p align="center">
+  <a href="https://github.com/FlowingSPDG"><img src="https://github.com/FlowingSPDG.png?size=200" width="160" alt="FlowingSPDG"></a>
+</p>
 
-![](https://komarev.com/ghpvc/?username=FlowingSPDG&color=blue)  
-**Tokyo-based Freelancer** dedicated to bridging the gap between low-level hardware and high-end studio workflows.  
-Founder/Lead Engineer of [MikanseiLaboratory](https://github.com/MikanseiLaboratory) Broadcast/Streaming Research & Development community.
+<p align="center">
+  <a href="https://x.com/FlowingSPDG"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://discord.com/users/190716720250355712"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+</p>
 
-Flowing(ふろー)といいます。 東京近郊で放送・配信プロダクション向けツールやハードウェアの制作や開発を行っているフリーランスのプログラマーです。  
-現在[未完成成果物研究所](https://github.com/MikanseiLaboratory)というコミュニティのオーナー・開発者として研究活動に従事しています。
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=rust,go,ts,react,nextjs,tauri,arduino,raspberrypi,aws,gcp,supabase,cursor" alt="Skills">
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/MikanseiLaboratory/eiviz"><img src="https://img.shields.io/badge/eiviz-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="eiviz"></a>
+  <a href="https://github.com/MikanseiLaboratory/vmix-utility"><img src="https://img.shields.io/badge/vmix--utility-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="vmix-utility"></a>
+  <a href="https://github.com/FlowingSPDG/gotv-plus-go"><img src="https://img.shields.io/badge/gotv--plus--go-F59E0B?style=for-the-badge&logo=counterstrike&logoColor=white" alt="gotv-plus-go"></a>
+  <a href="https://github.com/MikanseiLaboratory/omt-community-tools"><img src="https://img.shields.io/badge/OMT%20Tools-10B981?style=for-the-badge&logo=github&logoColor=white" alt="OMT Community Tools"></a>
+</p>
 
-## 💡 What I Do 
-I have a deep passion for crafting support tools for broadcast productions that stand up to the demands of live studio environments.  My current focus includes:
+<p align="center">
+  <img src="https://raw.githubusercontent.com/FlowingSPDG/FlowingSPDG/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="340" alt="Top languages by repository">
+  <img src="https://raw.githubusercontent.com/FlowingSPDG/FlowingSPDG/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="340" alt="Top languages by commits">
+  <br>
+  <img src="https://raw.githubusercontent.com/FlowingSPDG/FlowingSPDG/main/profile-summary-card-output/tokyonight/3-stats.svg" width="340" alt="GitHub stats">
+  <img src="https://raw.githubusercontent.com/FlowingSPDG/FlowingSPDG/main/profile-summary-card-output/tokyonight/4-productive-time.svg" width="340" alt="Commits by hour">
+</p>
 
-* **Embedded Hardwares:** Reliable hardware and firmwares including Rust/Embassy, Raspberry Pi/RP2040 or STM32.
-* **IP Control:** Control Studio equipments such as vMix, TriCaster, Panasonic Kairos using their API.
-* **Studio Utilities:** High-performance and reliable production support tools.
-* **Full-stack Development:** Robust backend systems (Go/Rust) and reactive UIs (React/TypeScript).
+<p align="center">
+  <a href="https://github.com/MikanseiLaboratory"><img src="https://img.shields.io/badge/MikanseiLaboratory-111827?style=for-the-badge&logo=github&logoColor=white" alt="MikanseiLaboratory"></a>
+</p>
 
----
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MikanseiLaboratory&theme=tokyonight" width="340" alt="MikanseiLaboratory stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MikanseiLaboratory&theme=tokyonight" width="340" alt="MikanseiLaboratory top languages by repository">
+</p>
 
-## 🏆 Featured Experience & Projects
-My tools have been battle-tested in world-class eSports tournaments and broadcasts.
-
-### 🎥 Broadcast & Streaming
-
-- **[eiviz](https://github.com/MikanseiLaboratory/eiviz)**
-  - Experimental vision mixing software. Unlimited M/E, cross-platform(Windows+macOS+Linux) with WGPU acceleration.
-- **[vmix-utility](https://github.com/MikanseiLaboratory/vmix-utility)**
-  - Trusted by: *VALORANT Champions Tour Japan*, *Apex Legends Global Series*, and more.
-- **[gotv-plus-go](https://github.com/FlowingSPDG/gotv-plus-go)**
-  - Widely used in CS:GO/CS2 Major tournaments: *PGL Major Stockholm/Antwerp*, *BLAST Major*, etc.
-- **HUD UI Systems**
-  - Designed and operated HUD graphic systems for *Apex Legends Global Series)*, *PUBG Mobile Championship*, and *ProSpi-A*.
-- **[OMT Community Tools](https://github.com/MikanseiLaboratory/omt-community-tools)**
-  - OMT(OpenMediaTransport) Community test suite
-
-### 💻 Software Engineering
-- **2026:** Desktop application developer for multiple production companies.
-- **2024-2025:** Backend & OSS development at multiple tech companies (Go/Rust/TypeScript).
-- **2024:** Score aggregation system for *Prospi-A Championship*.
-- **2023:** Full-stack development for major game companies (Go/React).
-
----
-
-## 🛠 Skills
-[![My Skills](https://skillicons.dev/icons?i=rust,go,ts,react,nextjs,tauri,arduino,raspberrypi,aws,gcp,supabase,cursor)](https://skillicons.dev)
-
----
-
-## 📬 Contact
-Feel free to reach out for project inquiries or technical discussions! (English / Japanese OK)
-
-[![](https://skillicons.dev/icons?i=discord)](https://discord.com/users/190716720250355712)
-[![X (formerly Twitter)](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/FlowingSPDG)
-
----
-
-## 📊 Stats & Personality
-<details>
-<summary><b>View GitHub Stats</b></summary>
-
-[![](https://raw.githubusercontent.com/FlowingSPDG/FlowingSPDG/main/profile-summary-card-output/nord_dark/0-profile-details.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)  
-[![](https://raw.githubusercontent.com/FlowingSPDG/FlowingSPDG/main/profile-summary-card-output/dracula/1-repos-per-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![](https://raw.githubusercontent.com/FlowingSPDG/FlowingSPDG/main/profile-summary-card-output/dracula/3-stats.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-</details>
-
-### SPDG
-~~SUPER PRETTY DENNOU GIRL!!~~  
-![tumblr_n3kdyxJ7kD1tudxtro1_500](https://github.com/user-attachments/assets/15c9a430-8597-419c-b4b9-58309fdd3d24)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/15c9a430-8597-419c-b4b9-58309fdd3d24" width="500" alt="Ene">
+</p>
